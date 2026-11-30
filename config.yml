@@ -17,11 +17,15 @@ pagination:
 
 minify:
     disableXML: true
-    # minifyOutput: true
+    minifyOutput: true
+    tdewolff:
+        html:
+            # Whitespace between inline elements affects spacing (social icons, index tree arrows).
+            keepWhitespace: true
 
 languages:
     en:
-        languageName: "English"
+        label: "English"
         weight: 1
         taxonomies:
           category: categories
